@@ -5,4 +5,4 @@ Welcome to the FullStack wiki!
 
 * [MVPs](https://github.com/ronnydeng67/FullStack/wiki/MVPs)
 
-* [Schema](github.com)
+* [Schema](https://github.com/ronnydeng67/FullStack/wiki/Schema)
