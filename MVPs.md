@@ -7,7 +7,7 @@ Gestbuy is a BestBuy clone. Shop for electronics, computers, appliances, cell ph
 * **Account register, login, logout, and demo user able.**
 * **User can add items to shopping cart**
 * **User can save items to favorite items**
-* **User make phurchase**
+* **User can make phurchase**
 
 ## **-----Bouns-------**
 
