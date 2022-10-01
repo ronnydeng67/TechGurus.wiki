@@ -19,7 +19,6 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | price       | float     | not null              |
-| quantity    | integer   | not null              |
 | descipation | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
@@ -40,6 +39,7 @@
 | id          | integer   | not null, primary key          |
 | item_id     | integer   | not null, indexed, foreign key |
 | cart_id     | integer   | not null, indexed, foreign key |
+| quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
