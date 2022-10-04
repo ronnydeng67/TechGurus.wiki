@@ -20,5 +20,10 @@ API Endpoints
 `cart`
 * `POST /api/cart` - create a cart
 * `PATCH /api/cart` - edit the cart
+* `DELETE /api/:id` - remove favorite
 
 
+`favorite`
+* `POST /api/favorite` - create favorite
+* `PATCH /api/favorite` - edit favorite
+* `DELETE /api/favorite` - remove favorite
