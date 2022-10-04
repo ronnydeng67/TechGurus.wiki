@@ -10,3 +10,5 @@ Welcome to the FullStack wiki!
 * [Sample State](https://github.com/ronnydeng67/FullStack/wiki/Sample-State)
 
 * [Backend Routes](https://github.com/ronnydeng67/FullStack/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/ronnydeng67/FullStack/wiki/Frontend-Routes)
