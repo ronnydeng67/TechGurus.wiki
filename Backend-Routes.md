@@ -4,7 +4,8 @@
 
 * `GET /` - `StaticPagesController#root`
 ***
-API Endpoints
+## API Endpoints
+
 `user`
 * `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
