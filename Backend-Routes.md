@@ -17,4 +17,8 @@ API Endpoints
 * `GET /api/items` - returns relevant items
 * `GET /api/item/:id` - returns one item
 
-`
+`cart`
+* `POST /api/cart` - create a cart
+* `PATCH /api/cart` - edit the cart
+
+
