@@ -1,10 +1,29 @@
 # Frontend Routes
 
-* `/login` - session form login
-* `/signup` - session form sign up
-* `/items` - item lists
-* `/items/:id` - item show page
-* `/users/:userId` - user show page
-* `/cart/:cartId` - cart show page
-* `/favorive/:favId` - favorite show page
-
+- ```/```
+   - ```Splash```
+- ```/login```
+   - ```SessionForm```
+- ```/signup```
+   - ```SessionForm```
+- ```/Products```
+   - ```ProductIndex```
+      - ```ProductIndexItem```
+- ```/users/:userId```
+   - ```ProfileComponent```
+   - ```ProductIndex```
+      - ```ProductIndexItem```
+- ```/orders/new```
+    - ```OrdersForm```
+- ```/orders/:productId```
+    - ```OrderShow```
+- ```/orders/:productId/edit```
+    - ```ReviewForm```
+- ```/reviews/:productId```
+    - ```ReviewShow```
+- ```/reviews/:productId/edit```
+    - ```ReviewForm```
+- ```/cart/:cartId```
+    - ```CartShow```
+- ```/cart/:productId/edit```
+    - ```CartForm```
