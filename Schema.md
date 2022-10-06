@@ -60,7 +60,6 @@
 | `updated_at`  | datetime  | not null                       |
 
 - `belongs_to user`
-- `has_many orders`
 - `has_many items`
 
 ## `favorite`
