@@ -1,7 +1,7 @@
-Welcome to the FullStack wiki!
+Welcome to the TechGurus wiki!
 
-
-### Fullstack whatever project is
+[TechGurus](www.bestbuy.com)
+### TechGurus
 
 * [MVPs](https://github.com/ronnydeng67/FullStack/wiki/MVPs)
 
