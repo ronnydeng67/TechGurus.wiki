@@ -30,7 +30,6 @@ Gestbuy is a BestBuy clone. Shop for electronics, computers, appliances, cell ph
 [README](https://github.com/ronnydeng67/FullStack)
 
 
-## **-----Bouns-------**
-
+## **Bouns**
 
 * **Store finder**
