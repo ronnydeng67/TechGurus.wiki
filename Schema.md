@@ -32,7 +32,6 @@
 | `updated_at`  | datetime  | not null              |
 
 - `has_many reviews`
-- `has_many favorites`
 
 ## `orders`
 
@@ -73,7 +72,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 - `belongs_to user`
-- `belongs_to item`
+- `has_many items`
 
 ## `reviews`
 
