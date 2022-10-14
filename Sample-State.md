@@ -54,7 +54,7 @@
                 reviews: [43,32,3214]
             }
         },
-        cart: {
+        carts: {
             1: {
                 id: 1,
                 userId: 2,
@@ -74,7 +74,7 @@
                 quantity: 1,
             }
         },
-        favorite: {
+        favorites: {
             1: {
                 id: 1,
                 userId: 1,
