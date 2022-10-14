@@ -27,6 +27,7 @@
 | `name`        | string    | not null              |
 | `price`       | float     | not null              |
 | `description` | text      | not null              |
+| `department`  | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
