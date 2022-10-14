@@ -30,7 +30,6 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-- `belongs_to cart`
 - `has_many reviews`
 - `has_many favorites`
 
