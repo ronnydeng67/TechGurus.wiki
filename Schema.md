@@ -72,7 +72,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 - `belongs_to user`
-- `has_many items`
+- `belongs_to item`
 
 ## `reviews`
 
