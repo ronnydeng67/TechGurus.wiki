@@ -44,7 +44,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 
-- `belongs_to items`
+- `belongs_to item`
 - `belongs_to user`
 
 ## `carts`
@@ -59,7 +59,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 - `belongs_to user`
-- `belongs_to items`
+- `belongs_to item`
 
 ## `favorites`
 
