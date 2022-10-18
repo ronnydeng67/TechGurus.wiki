@@ -44,10 +44,10 @@
 | `updated_at`  | datetime  | not null                       |
 
 
-- `has_many items`
+- `belongs_to items`
 - `belongs_to user`
 
-## `cart`
+## `carts`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -59,9 +59,9 @@
 | `updated_at`  | datetime  | not null                       |
 
 - `belongs_to user`
-- `has_many items`
+- `belongs_to items`
 
-## `favorite`
+## `favorites`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
