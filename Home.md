@@ -1,6 +1,6 @@
 Welcome to the TechGurus wiki!
 
-[TechGurus](https://www.bestbuy.com)
+[TechGurus](https://tech-gurus.herokuapp.com/)
 ### TechGurus
 
 * [MVPs](https://github.com/ronnydeng67/FullStack/wiki/MVPs)
